@@ -59,6 +59,15 @@ public partial class UserDataManager : Node
 		}
 		
 	}
+	public bool IsDailyDone()
+	{
+		return CheckLastLoginStatus() == LoginDateStatus.Today;
+	}
+
+	public void AddScore(int score)
+	{
+		userData.totalScore += score;
+	}
 
 
 	
