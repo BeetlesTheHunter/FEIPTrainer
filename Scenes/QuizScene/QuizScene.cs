@@ -40,6 +40,7 @@ public partial class QuizScene : Control
 	private void RaiseWrongAnswer() => WrongAnswer?.Invoke();
 
 	[Export] private CharacterData testCharacterData;
+	[Export] private CharacterData testEnemyCharacterData;
 	public override void _Ready()
 	{
 		ButtonA.Pressed += HandleButtonAPressed;
@@ -49,7 +50,7 @@ public partial class QuizScene : Control
 
         //combatScene.CombatOver += HandleCombatOver;
 
-		combatScene.Init(testCharacterData,testCharacterData);
+		combatScene.Init(testCharacterData,testEnemyCharacterData);
 		combatScene.CombatOver += HandleCombatOver;
 
 	}
